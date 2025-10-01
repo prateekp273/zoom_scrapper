@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Great software for meetings",
+    "review": "Zoom is reliable and easy to use. Loved the video quality and simplicity.",
+    "date": "2023-02-15",
+    "source": "g2"
+  },
+  {
+    "title": "User-friendly and efficient",
+    "review": "The interface is intuitive and it integrates well with other tools.",
+    "date": "2023-03-10",
+    "source": "g2"
+  },
+  {
+    "title": "Excellent for team collaboration",
+    "review": "The platform is stable, and the features like screen sharing are very helpful.",
+    "date": "2023-05-05",
+    "source": "capterra"
+  },
+  {
+    "title": "Highly recommend for small businesses",
+    "review": "The customer support is responsive, and the setup was easy.",
+    "date": "2023-06-12",
+    "source": "capterra"
+  },
+  {
+    "title": "Powerful and reliable",
+    "review": "TrustRadius reviews helped us choose this tool, and it has exceeded expectations.",
+    "date": "2023-07-20",
+    "source": "trustradius"
+  },
+  {
+    "title": "Great analytics and reporting",
+    "review": "We use it daily, and the insights are extremely useful for our team.",
+    "date": "2023-08-02",
+    "source": "trustradius"
+  }
+]
